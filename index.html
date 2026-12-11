@@ -6,21 +6,19 @@
 <meta name="theme-color" content="#FFFFFF">
 <title>The all-new electric GLB | Mercedes-Benz GLB 250+ electric</title>
 
-<meta name="description" content="2027년형 Mercedes-Benz GLB 250+ electric. 휠베이스 2,889mm의 넓어진 실내, 540L 트렁크와 127L 프렁크, 사용 가능 용량 85kWh 배터리와 최대 320kW 급속 충전. 국내 가격 6,990만 원(부가세 포함, 개별소비세 5% 반영).">
+<meta name="description" content="2027년형 Mercedes-Benz GLB 250+ electric. 휠베이스 2,889mm의 넓어진 실내, 540L 트렁크와 127L 프렁크, 사용 가능 용량 85kWh 배터리와 최대 320kW 급속 충전. 출시 발표 기준 가격 6,990만 원(부가세 포함, 개별소비세 5% 반영, 공식 가격표 확인 필요).">
 <meta name="robots" content="index, follow">
 
-<!-- ▼ [배포 시 설정] 공개 주소가 정해지면 아래 주석을 풀고 실제 주소로 바꿔 주세요.
-<link rel="canonical" href="https://(배포 주소)/">
-<meta property="og:url" content="https://(배포 주소)/">
--->
+<link rel="canonical" href="https://jnohjingyu.github.io/GLB_EQ/">
+<meta property="og:url" content="https://jnohjingyu.github.io/GLB_EQ/">
+<link rel="icon" href="data:,">
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:site_name" content="Mercedes-Benz GLB electric">
 <meta property="og:title" content="The all-new electric GLB | GLB 250+ electric">
 <meta property="og:description" content="넓어진 실내와 앞뒤 적재 공간, 800V 급속 충전. GLB 250+ electric의 가격·제원·사양을 확인하세요.">
-<!-- ▼ [배포 시 설정] 카카오톡·SNS 미리보기는 절대 주소가 필요합니다. 배포 후 "https://(배포 주소)/images/og-glb.jpg" 로 바꿔 주세요. -->
-<meta property="og:image" content="images/og-glb.jpg">
+<meta property="og:image" content="https://jnohjingyu.github.io/GLB_EQ/images/og-glb.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="주택 앞에 주차된 The all-new electric GLB">
@@ -28,7 +26,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="The all-new electric GLB | GLB 250+ electric">
 <meta name="twitter:description" content="넓어진 실내와 앞뒤 적재 공간, 800V 급속 충전. GLB 250+ electric의 가격·제원·사양을 확인하세요.">
-<meta name="twitter:image" content="images/og-glb.jpg">
+<meta name="twitter:image" content="https://jnohjingyu.github.io/GLB_EQ/images/og-glb.jpg">
 
 <script type="application/ld+json">
 {
@@ -38,14 +36,14 @@
       "@type": "WebPage",
       "name": "The all-new electric GLB | Mercedes-Benz GLB 250+ electric",
       "description": "2027년형 Mercedes-Benz GLB 250+ electric의 가격·제원·사양 안내",
-      "inLanguage": "ko-KR"
+      "inLanguage": "ko-KR",
+      "url": "https://jnohjingyu.github.io/GLB_EQ/"
     },
     {
       "@type": "Product",
       "name": "Mercedes-Benz GLB 250+ electric (MY27)",
       "brand": { "@type": "Brand", "name": "Mercedes-Benz" },
-      "description": "사용 가능 용량 85kWh 배터리, 800V 전기 아키텍처, 최대 320kW DC 급속 충전을 지원하는 전기 SUV",
-      "offers": { "@type": "Offer", "priceCurrency": "KRW", "price": "69900000" }
+      "description": "사용 가능 용량 85kWh 배터리, 800V 전기 아키텍처, 최대 320kW DC 급속 충전을 지원하는 전기 SUV"
     }
   ]
 }
@@ -541,6 +539,39 @@ img.image-empty.zoomable-image{cursor:default;}
 .calc-note{margin-top:18px;font-size:13px;line-height:1.75;color:var(--text-soft);}
 @media(max-width:760px){.calc-result{grid-template-columns:1fr;}.calc-card .value{font-size:clamp(24px,7vw,30px);}}
 
+/* 전기차 구매 보조금 — 공용 계산기(.evs)를 #ev-subsidy 안에서만 GLB 스타일로 덮어씀 */
+#ev-subsidy{border-top:1px solid var(--line);}
+.subsidy-calc{margin-top:clamp(28px,3.4vw,44px);}
+.subsidy-msg{font-size:15px;color:var(--text-soft);}
+.subsidy-retry{display:block;margin-top:12px;min-height:44px;padding:0 20px;border:1px solid var(--line-strong);border-radius:999px;font-size:14px;font-weight:700;}
+#ev-subsidy .evs{--evs-fg:var(--text);--evs-bg:#fff;--evs-sub:var(--text-soft);--evs-line:var(--line);--evs-field:var(--line-strong);--evs-accent:var(--accent);--evs-warn:var(--warn);max-width:none;padding:0;line-height:1.65;word-break:keep-all;}
+#ev-subsidy .evs-body{gap:clamp(16px,2.4vw,28px);}
+#ev-subsidy .evs-form,#ev-subsidy .evs-out{min-width:0;padding:clamp(20px,2.6vw,32px);border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow);}
+#ev-subsidy .evs-out{top:calc(var(--header-h) + 24px);}
+#ev-subsidy .evs-label{font-weight:700;color:var(--text);}
+#ev-subsidy .evs-model{font-weight:800;color:var(--text);}
+#ev-subsidy .evs-price-v{font-weight:800;color:var(--text);white-space:nowrap;}
+#ev-subsidy .evs-select{border-radius:var(--radius-sm);font-weight:700;}
+#ev-subsidy .evs-seg{border-radius:var(--radius-sm);overflow:hidden;}
+#ev-subsidy .evs-seg-b{font-weight:700;}
+#ev-subsidy .evs-seg-b.is-on{background:var(--accent);color:#fff;}
+#ev-subsidy .evs-rows > div:first-child{display:none;} /* 차량 가격은 왼쪽 차량 정보에 표시 */
+#ev-subsidy .evs-rows > div:nth-child(2){padding-top:0;}
+#ev-subsidy .evs-rows dd{font-weight:700;color:var(--text);}
+#ev-subsidy .evs-row.is-off dd{font-weight:500;color:var(--text-soft);}
+#ev-subsidy .evs-total{margin-top:20px;padding:18px 20px;border:1px solid var(--accent-line);border-radius:var(--radius-sm);background:var(--accent-soft);}
+#ev-subsidy .evs-net{margin-top:12px;padding:18px 20px;border-radius:var(--radius-sm);background:var(--accent-deep);}
+#ev-subsidy .evs-total-v{font-weight:900;color:var(--accent-deep);}
+#ev-subsidy .evs-net-l{color:#fff;}
+#ev-subsidy .evs.is-muted .evs-total-v{font-size:21px;color:var(--accent-deep);}
+#ev-subsidy .evs-net-v,#ev-subsidy .evs.is-muted .evs-net-v{font-weight:900;color:#fff;}
+#ev-subsidy .evs.is-muted .evs-net-v{font-size:24px;}
+#ev-subsidy .evs-link{display:inline-flex;align-items:center;min-height:44px;color:var(--accent-deep);font-weight:700;}
+@media(max-width:767px){
+  #ev-subsidy .evs-total,#ev-subsidy .evs-net{padding:16px;}
+  #ev-subsidy .evs-meta{margin-top:20px;}
+}
+
 /* footer */
 .site-footer{padding:44px 0 52px;border-top:1px solid var(--line);background:#fff;color:var(--text-faint);font-size:12.5px;line-height:1.9;}
 .site-footer p + p{margin-top:6px;}
@@ -597,6 +628,12 @@ const IMAGE_LINKS = {
   color696U:   "images/color-696u-jet-black.webp"
 };
 </script>
+<!-- 공용 전기차 보조금 계산기 위치(JSON·JS·CSS 공통 기준 · CLA 페이지와 동일). 공용 데이터는 이 페이지에 복사하지 않는다 -->
+<script>window.EV_SUBSIDY_SOURCE = window.EV_SUBSIDY_SOURCE || {
+  base: '',                                /* 공용 저장소 GitHub Pages 주소(HTTPS). 배포 확인 후에만 입력 · 비어 있으면 cdnBase 사용 */
+  cdnBase: 'https://cdn.jsdelivr.net/gh/JNOHJINGYU/ev-subsidy@main/',
+  devBase: '../../../공용보조금 데이터 파일/'   /* 로컬 개발: 바탕 화면 폴더를 서버 루트로 연 경우 */
+};</script>
 </head>
 <body>
 <a class="skip-link" href="#main">본문 바로가기</a>
@@ -607,6 +644,7 @@ const IMAGE_LINKS = {
     <button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="siteNav" aria-label="메뉴 열기"><span></span></button>
     <nav class="site-nav" id="siteNav" aria-label="페이지 섹션">
       <a href="#spec">가격·제원</a>
+      <a href="#ev-subsidy">보조금</a>
       <a href="#mma">MMA 기술</a>
       <a href="#cost-simulation">유지비</a>
       <a href="#colors">외장 컬러</a>
@@ -651,6 +689,7 @@ const IMAGE_LINKS = {
       <div>
         <p class="model">GLB 250+ electric · Progressive</p>
         <p class="big">69,900,000<small>원</small></p>
+        <p class="price-cond">출시 발표 기준 참고 가격 · 계약 전 공식 가격표 확인 필요</p>
       </div>
       <dl>
         <div><dt>국내 판매 트림</dt><dd>GLB 250+ electric 단일 트림</dd></div>
@@ -681,6 +720,17 @@ const IMAGE_LINKS = {
       </table>
     </div>
     <p class="note">상기 사양은 본사 정책 및 상황에 따라 예고 없이 변경될 수 있습니다. 최종 사양과 가격은 메르세데스-벤츠 코리아 공식 자료를 기준으로 합니다.</p>
+  </div>
+</section>
+
+<!-- EV SUBSIDY · 공용 계산기(shared/ev-subsidy.js) · 데이터는 공용 data/ev-subsidy.json -->
+<section id="ev-subsidy" aria-labelledby="subsidyTitle">
+  <div class="wrap">
+    <span class="eyebrow reveal">EV PURCHASE SUBSIDY</span>
+    <h2 class="section-title reveal" id="subsidyTitle">전기차 구매 보조금</h2>
+    <p class="section-desc reveal">거주 지역에 따른 전기차 구매 지원 혜택을 확인하세요.</p>
+    <div class="subsidy-calc" id="evSubsidy"><p class="subsidy-msg">보조금 계산기를 불러오는 중입니다.</p></div>
+    <p class="note">차량 가격은 출시 발표 기준 참고 가격입니다. 보조금 적용 예상 구매가격은 차량 기본 가격에서 보조금만 뺀 금액입니다. 취득세·등록비 등 별도 비용이 포함된 최종 실구매가가 아닙니다.</p>
   </div>
 </section>
 
@@ -1371,6 +1421,104 @@ function initHeader(){
   window.addEventListener('resize', () => { if(window.innerWidth > 1080) close(); });
 }
 
+/* ---------- 전기차 구매 보조금 (공용 계산기 연동) ---------- */
+const SUBSIDY_LINEUP = 'glb-electric';   // 공식 모델 코드는 공용 데이터의 라인업 매핑에서 가져온다
+const SUBSIDY_PENDING = 'GLB 250+ electric의 공식 보조금이 확인되면 해당 정보가 업데이트됩니다. 실제 지원금은 등록 지역, 지급 조건 및 예산 소진 여부에 따라 달라질 수 있습니다.';
+const SUBSIDY_TIMEOUT_MS = 10000;
+let subsidyBusy = false;
+/* 후보 경로: base(Pages) → cdnBase(jsDelivr) → devBase(로컬) */
+function subsidyBases(){
+  const c = window.EV_SUBSIDY_SOURCE || {};
+  return [c.base, c.cdnBase, c.devBase].filter(Boolean).map(b => String(b).replace(/\/?$/, '/'));
+}
+function loadSubsidyAsset(tag, attrs){
+  return new Promise((resolve, reject) => {
+    const el = Object.assign(document.createElement(tag), attrs);
+    const fail = () => { clearTimeout(timer); el.remove(); reject(new Error(attrs.src || attrs.href)); };
+    const timer = setTimeout(fail, SUBSIDY_TIMEOUT_MS);
+    el.addEventListener('load', () => { clearTimeout(timer); resolve(el); });
+    el.addEventListener('error', fail);
+    document.head.appendChild(el);
+  });
+}
+async function loadSubsidyCore(){
+  for(const b of subsidyBases()){
+    try {
+      if(typeof window.initEVSubsidy !== 'function') await loadSubsidyAsset('script', { src: b + 'shared/ev-subsidy.js', async: true });
+      if(typeof window.initEVSubsidy !== 'function') continue;
+      if(!document.getElementById('evsCss')){
+        await loadSubsidyAsset('link', { rel: 'stylesheet', href: b + 'shared/ev-subsidy.css', id: 'evsCss' });   // 실패하면 스타일 없는 계산기를 보여 주지 않는다
+      }
+      return b;
+    } catch(e){ console.warn('[EVSubsidy] 로딩 실패', e.message); }
+  }
+  throw new Error('공용 계산기 파일을 불러오지 못했습니다');
+}
+/* 계산기가 화면을 갱신할 때마다 호출: GLB 문구와 미확정·미등록·지급 제외 상태 표시 (금액 계산은 공용 JS 그대로) */
+function subsidyView(box, s){
+  const calc = box.__evs;
+  if(s.modelId && s.vehiclePrice == null){ calc.setPrice(BASE_PRICE); return; }   // 공식 모델이 여러 개라 선택하는 경우에도 가격 유지
+  const q = sel => box.querySelector(sel);
+  const rows = Array.from(box.querySelectorAll('.evs-row'));   // [가격, 국고, 지자체, 국비 전환, 지방비 전환]
+  const label = q('.evs-total-l'), total = q('.evs-total-v'), net = q('.evs-net'), netV = q('.evs-net-v'), note = q('.evs-note');
+  const setNote = t => { note.textContent = t; note.hidden = false; };
+  rows[1].querySelector('dt').textContent = '국고 보조금';
+  q('.evs-net-l').textContent = '보조금 적용 예상 구매가격';
+  if(label.textContent === '총 예상 보조금') label.textContent = '예상 총 보조금';
+
+  const lineup = calc.data.lineup && calc.data.lineup[SUBSIDY_LINEUP];
+  const v = s.verdict;
+  if(v !== 'prev-year' && lineup && lineup.status === 'excluded'){
+    rows.slice(1).forEach(r => { r.querySelector('dd').textContent = '지급 대상 아님'; });
+    label.textContent = '예상 총 보조금';
+    total.textContent = '지급 대상 아님';
+    net.hidden = true;
+    setNote('GLB 250+ electric은 공식 보조금 지급 대상에서 제외된 차량입니다.');
+    return;
+  }
+  const lead = {
+    unlisted: '', 'amount-null': '',
+    unknown: '공용 보조금 데이터에 아직 등록되지 않았습니다. ',
+    'model-missing': '선택한 지역의 보조금 데이터가 아직 등록되지 않았습니다. ',
+    'region-missing': '선택한 지역의 보조금 데이터가 아직 등록되지 않았습니다. ',
+    'prev-year': calc.data.year + '년 데이터는 올해 보조금으로 적용하지 않습니다. '
+  }[v];
+  if(lead === undefined) return;   // 확정 금액·지역 선택 전·접수 마감 등은 공용 계산기 표시를 그대로 사용
+  if(v !== 'amount-null' && v !== 'model-missing') [1, 2].forEach(i => { rows[i].querySelector('dd').textContent = '미확정'; });
+  label.textContent = '예상 총 보조금';
+  total.textContent = '공식 발표 후 확인 가능';
+  net.hidden = false;
+  netV.textContent = '산정 대기';
+  setNote(lead + SUBSIDY_PENDING);
+}
+function initSubsidy(){
+  const box = $('#evSubsidy');
+  if(!box || box.__evs || subsidyBusy) return;
+  subsidyBusy = true;
+  box.innerHTML = '<p class="subsidy-msg">보조금 계산기를 불러오는 중입니다.</p>';
+  loadSubsidyCore().then(base => {
+    window.initEVSubsidy({
+      container: box, dataUrl: base + 'data/ev-subsidy.json', theme: 'light', heading: false,
+      modelId: SUBSIDY_LINEUP, vehicleName: 'GLB 250+ electric · Progressive', vehiclePrice: BASE_PRICE,
+      onChange: s => subsidyView(box, s)
+    });
+  }).catch(err => {
+    console.warn('[EVSubsidy]', err.message);
+    box.innerHTML = '<p class="subsidy-msg" role="alert">네트워크 문제로 보조금 계산기를 불러오지 못했습니다. 연결을 확인한 뒤 다시 시도해 주세요.</p><button type="button" class="subsidy-retry">다시 불러오기</button>';
+    box.querySelector('button').addEventListener('click', initSubsidy);
+  }).finally(() => { subsidyBusy = false; });
+}
+/* 섹션이 가까워질 때 한 번만 불러온다 */
+function watchSubsidy(){
+  const sec = $('#ev-subsidy');
+  if(!sec) return;
+  if(location.hash === '#ev-subsidy' || !('IntersectionObserver' in window)) return initSubsidy();
+  const io = new IntersectionObserver(en => {
+    if(en.some(e => e.isIntersecting)){ io.disconnect(); initSubsidy(); }
+  }, { rootMargin: '800px 0px' });
+  io.observe(sec);
+}
+
 function init(){
   applyImages(document);
   initColors();
@@ -1378,6 +1526,7 @@ function init(){
   initCostCalc();
   initReveal();
   markZoomable();
+  watchSubsidy();
 }
 if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
